@@ -164,5 +164,6 @@ Define validation rules for your content metadata in `norgolith.toml`. Learn mor
 ## Need Help?
 Join the [Neorg community on Discord](https://discord.gg/T6EgTAX7ht) for support and discussions in the `#norgolith` channel.
 
+[Next: Configuration Reference →](Configuration)
 
 [Tera]: https://keats.github.io/tera/
