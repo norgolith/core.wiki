@@ -1,6 +1,6 @@
 # Welcome to Norgolith Wiki
 
-The monolithic Norg static site generator built with Rust. Transform your Norg content into high-performance websites with validation and ease.
+The monolithic Norg static site generator built with Rust. Transform your Norg content into high-performance websites with validation and ease. **Currently, the wiki targets the next minor release version** (`0.2.0`).
 
 ## Key Features
 - **Norg-First Workflow**: Write in Norg, publish as HTML.
