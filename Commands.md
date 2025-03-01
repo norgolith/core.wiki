@@ -1,6 +1,6 @@
 # Command Reference
 
-Norgolith provides a powerful CLI for managing your static sites and theme. This reference covers all commands and their options.
+Norgolith provides a powerful CLI for managing your static sites and themes. This reference covers all commands and their options.
 
 ## Global Options
 These options are available for all commands:
@@ -27,7 +27,7 @@ lith init [OPTIONS] [NAME]
 
 #### Examples
 ```sh
-# Interactive setup
+# Interactive setup (default)
 lith init my-blog --prompt
 
 # Quick setup with sane defaults, e.g. `en-US` as the language code
