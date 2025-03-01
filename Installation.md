@@ -52,7 +52,7 @@ Add Norgolith to your system packages:
       nixosConfigurations.mysystem = nixpkgs.lib.nixosSystem {
         modules = [
           {
-          # add norgolith as a package
+            # add norgolith as a package
             environment.systemPackages = [
               norgolith.packages.x86_64-linux.default
             ];
@@ -64,3 +64,5 @@ Add Norgolith to your system packages:
 ```
 
 > Special thanks to [@Ladas552](https://github.com/Ladas552) for providing this example flake
+
+[Next: Create your first site →](Getting-Started)
