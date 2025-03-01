@@ -27,7 +27,7 @@ This will provide an interactive shell with all dependencies pre-installed.
 #### Step 4: Build and Test
 ```sh
 cargo build
-cargo nextest run
+cargo nextest run --test-threads=1
 ```
 
 > [!IMPORTANT]
