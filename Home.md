@@ -10,7 +10,7 @@ The monolithic Norg static site generator built with Rust. Transform your Norg c
 - **Content Schemas**: Opt-in metadata structure enforcement.
 
 **Get Started**:
-[Installation](Installation) | [Quick Start](Getting-Started) | [Configuration Reference](Configuration)
+[Installation](Installation) | [Quick Start](Getting-Started) | [Configuration Reference](Configuration) | [Contributing](Contributing)
 
 ## Project Philosophy
 1. **Precision**: Leverage Rust's type safety.
