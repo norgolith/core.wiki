@@ -75,6 +75,9 @@ required = ["title", "author", "created_at"]
 type = "string"
 max_length = 120
 
+[content_schema.fields.author]
+type = "string"
+
 [content_schema.posts.rules]
 if = { draft = false }
 then = { required = ["publish_date"] }
