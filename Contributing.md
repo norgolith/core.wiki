@@ -148,13 +148,6 @@ cargo test -- --test-threads=1
 - Use Tokio's [test framework](https://tokio.rs/tokio/topics/testing).
 - Include unit tests for individual functions.
 
-### Test Coverage
-- Aim for high test coverage
-- Use [tarpaulin](https://github.com/xd009642/tarpaulin) to check coverage:
-```sh
-cargo tarpaulin --ignore-tests
-```
-
 ## Pull Request Process
 ### 1. Fork the Repository
 For the Norgolith repository to your GitHub account.
