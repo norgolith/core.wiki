@@ -123,6 +123,8 @@ Norgolith follows the [Conventional Commits] specification. This ensures a consi
 - `refactor`: Code refactoring.
 - `test`: Adding or updating tests.
 - `chore`: Maintenance tasks.
+- `ci`: CI/CD changes.
+- `revert`: Revert changes.
 
 ##### Example Commit Messages
 ```
