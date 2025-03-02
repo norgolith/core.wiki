@@ -36,7 +36,7 @@ mysite/
 - `content/`: store your Norg files here. Each file will be converted to HTML.
 - `templates/`: customize the HTML output using [Tera] templates.
 
-> [!NOTE]
+> [!TIP]
 > 
 > You might want to add `.build` directory to your `gitignore`.
 
@@ -125,7 +125,7 @@ Now that you have a basic site up and running, here are some ways to extend it:
 #### 1. Customize Templates
 Edit the files in `templates/` to change the look and feel of your site. Norgolith uses the [Tera] templating engine, which is inspired by `Jinja2`. Please make sure to read the [docs](https://keats.github.io/tera/docs/) to understand how to properly use it.
 
-> [!NOTE]
+> [!TIP]
 > 
 > The default `base.html` template is using the Tailwind V4 CSS framework from CDN, you can safely remove it if you do not want to use Tailwind at all.
 
@@ -136,7 +136,7 @@ e.g. lith theme pull github:NTBBloodbath/norgolith-pico-theme
 
 Learn more about the themes in the [Theming](Theming) guide section.
 
-> [!IMPORTANT]
+> [!CAUTION]
 > 
 > Theme templates will override the user-defined templates by design if they are named exactly the same in both the user's templates directory and the theme templates directory. This might change in the future.
 
