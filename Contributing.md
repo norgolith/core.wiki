@@ -152,7 +152,7 @@ cargo test -- --test-threads=1
 
 ## Pull Request Process
 ### 1. Fork the Repository
-For the Norgolith repository to your GitHub account.
+Fork the Norgolith repository to your GitHub account.
 
 ### 2. Create a Feature Branch
 Follow the [Feature Branch Workflow].
