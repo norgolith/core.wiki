@@ -61,6 +61,15 @@ engine = "prism"  # or "hljs"
 - `enable`: Enable or disable syntax highlighting. `false` by default.
 - `engine `: Choose between `prism` (default) or `hljs`.
 
+## Extra configurations
+Norgolith also lets you declare any arbitrary configuration option in an `[extra]` section. This aims to allow the user to add any extra option to be used in the site templates.
+
+### Example: Setting up a repository URL
+```toml
+[extra]
+repo_url = "https://github.com/NTBBloodbath/norgolith"
+```
+
 ## Practical Examples
 ### Example 1: Blog Configuration
 ```toml
