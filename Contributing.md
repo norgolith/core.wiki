@@ -164,7 +164,7 @@ Follow the [Feature Branch Workflow].
 - Squash any non-relevant commit message (e.g. fixes to your own Pull Request code) to keep the commit history as clean as possible.
 
 ### 4. Code Review
-- Address any feedback from reviewers (please try to use [Conventional Comments](conventionalcomments.org) whenever possible).
+- Address any feedback from reviewers. Please try to use [Conventional Comments](https://conventionalcomments.org) whenever possible while reviewing code.
 - Update your PR as needed.
 
 ### 5. Merge
