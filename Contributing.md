@@ -120,7 +120,7 @@ Norgolith follows the [Conventional Commits] specification. This ensures a consi
 - `docs`: Documentation changes.
 - `style`: Code style changes (formatting, linting).
 - `perf`: Performance changes.
-- `ref`: Code refactoring.
+- `refactor`: Code refactoring.
 - `test`: Adding or updating tests.
 - `chore`: Maintenance tasks.
 
