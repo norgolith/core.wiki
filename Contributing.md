@@ -30,7 +30,7 @@ cargo build
 cargo nextest run --test-threads=1
 ```
 
-> [!IMPORTANT]
+> [!TIP]
 > 
 > If you are testing changes that require an existing Norgolith site, you could create a new site called `my-site` in Norgolith's project root directory, `my-site` is gitignored so there won't be any risk of `git add`ing it per accident.
 
