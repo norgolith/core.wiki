@@ -116,7 +116,7 @@ You can include other templates within a template.
 {% block content %}
     <article>
         <h1>{{ metadata.title }}</h1>
-        <p class="meta">By {{ metadata.author }} on {{ metadata.created_at | date("%Y-%m-%d") }}</p>
+        <p class="meta">By {{ metadata.author }} on {{ metadata.created | date("%Y-%m-%d") }}</p>
         <div class="content">{{ content }}</div>
         <ul class="categories">
             {% for category in metadata.categories %}
@@ -134,11 +134,11 @@ You can include other templates within a template.
 
 {% block content %}
     <section class="posts">
-        {% for post in site.posts %}
+        {% for post in posts %}
             <article>
                 <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
-                <p class="meta">By {{ post.author }} on {{ post.created_at | date("%Y-%m-%d") }}</p>
-                <div class="excerpt">{{ post.excerpt }}</div>
+                <p class="meta">By {{ post.author }} on {{ post.created | date("%Y-%m-%d") }}</p>
+                <span class="description">{{ post.description }}</span>
             </article>
         {% endfor %}
     </section>
