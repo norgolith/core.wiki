@@ -28,9 +28,18 @@ Templates in Norgolith are written in HTML with Tera's templating syntax. They a
 
 ## Template Variables
 Norgolith provides several variables for use in your templates:
-- `metadata`: Frontmatter data from the Norg file.
+- `metadata`: Frontmatter data from the Norg file (includes an additional `permalink` field).
 - `config`: Global site configuration from `norgolith.toml`
 - `content`: The rendered HTML content.
+- `posts`: All the posts metadata as an array.
+
+> [!IMPORTANT]
+> 
+> 1. Right now `posts` will retrieve all of the content files from `posts/` directory in `content/`, including draft posts. You will have to filter it on your own in the templates by checking for the `draft` metadata field.
+>
+> 2. Additionally to the regular metadata from the posts, `posts` will also contain a `raw` metadata field, containing the HTML code for the post. This is useful if you are creating a recent posts section and you want to display part of the post content additional to the post description. See the picture below for an example.
+
+![demo recent posts with post description](https://github.com/user-attachments/assets/a7b2fe09-bdc5-4a14-94e6-416484a3d7ab)
 
 ### Example
 ```html
