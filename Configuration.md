@@ -48,7 +48,7 @@ min_items = 1
 For a detailed guide on content schemas, see the [Content Schemas Guide](Content-Schemas).
 
 ## Syntax Highlighting
-Norgolith supports syntax highlighting for code blocks in your content. You can configure it in the `[highlighter] section.
+Norgolith supports syntax highlighting for code blocks in your content. You can configure it in the `[highlighter]` section.
 
 ### Example: Syntax Highlighting Configuration
 ```toml
@@ -60,6 +60,14 @@ engine = "prism"  # or "hljs"
 #### Options
 - `enable`: Enable or disable syntax highlighting. `false` by default.
 - `engine `: Choose between `prism` (default) or `hljs`.
+
+## RSS
+Norgolith supports RSS feeds out-of-the-box for the site posts (any content in the `posts/` subdirectory), and is enabled by default. You can configure its behaviour in the `[rss]` section.
+
+#### Options
+- `enable`: Enable or disable RSS generation. `true` by default.
+- `description`: RSS feed description. `"Latest posts"` by default.
+- `ttl`: Sets the [ttl](https://www.rssboard.org/rss-specification#ltttlgtSubelementOfLtchannelgt) value. `60` by default.
 
 ## Extra configurations
 Norgolith also lets you declare any arbitrary configuration option in an `[extra]` section. This aims to allow the user to add any extra option to be used in the site templates.
