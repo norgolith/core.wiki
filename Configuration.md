@@ -68,6 +68,7 @@ Norgolith supports RSS feeds out-of-the-box for the site posts (any content in t
 - `enable`: Enable or disable RSS generation. `true` by default.
 - `description`: RSS feed description. `"Latest posts"` by default.
 - `ttl`: Sets the [ttl](https://www.rssboard.org/rss-specification#ltttlgtSubelementOfLtchannelgt) value. `60` by default.
+- `image`: Sets the image used as the RSS feed favicon. `"/assets/favicon.png"` by default.
 
 ## Extra configurations
 Norgolith also lets you declare any arbitrary configuration option in an `[extra]` section. This aims to allow the user to add any extra option to be used in the site templates.
