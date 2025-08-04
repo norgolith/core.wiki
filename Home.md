@@ -4,7 +4,7 @@ The monolithic Norg static site generator built with Rust. Transform your Norg c
 
 > [!NOTE]
 > 
-> **A brand new [documentation site](https://ntbbloodbath.github.io/norgolith/docs) has been created, and this wiki will be deprecated for the next release**.
+> **A brand new [documentation site](https://norgolith.amartin.beer/docs) has been created, and this wiki will be deprecated for the next release**.
 
 ## Key Features
 - **Norg-First Workflow**: Write in Norg, publish as HTML.
